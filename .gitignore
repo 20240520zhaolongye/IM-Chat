@@ -1,0 +1,36 @@
+# Build output
+Debug/
+Release/
+x64/
+build-*/
+*.obj
+*.o
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.idb
+*.recipe
+*.log
+*.tlog
+
+# Qt generated files
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+Makefile
+Makefile.*
+object_script.*
+
+# IDE/user files
+*.user
+*.user.*
+*.suo
+*.vcxproj.user
+*.VC.db
+*.opendb
+.vs/
+
+# OS files
+Thumbs.db
+.DS_Store

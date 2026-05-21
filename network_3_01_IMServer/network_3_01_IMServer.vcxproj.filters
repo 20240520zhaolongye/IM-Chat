@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="net">
+      <UniqueIdentifier>{3f09eb84-cf92-4230-86a8-e66a80ff578a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="mediator">
+      <UniqueIdentifier>{111104c2-fc7d-45ee-b2f9-c24a6b38d576}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="mysql">
+      <UniqueIdentifier>{560b2f54-ce52-4618-8d93-0f298cfbb126}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="IMServer.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="net\TcpClient.cpp">
+      <Filter>net</Filter>
+    </ClCompile>
+    <ClCompile Include="net\TcpServer.cpp">
+      <Filter>net</Filter>
+    </ClCompile>
+    <ClCompile Include="net\Udp.cpp">
+      <Filter>net</Filter>
+    </ClCompile>
+    <ClCompile Include="CKernel.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="mediator\TcpClientMediator.cpp">
+      <Filter>mediator</Filter>
+    </ClCompile>
+    <ClCompile Include="mediator\TcpServerMediator.cpp">
+      <Filter>mediator</Filter>
+    </ClCompile>
+    <ClCompile Include="mediator\UdpMediator.cpp">
+      <Filter>mediator</Filter>
+    </ClCompile>
+    <ClCompile Include="MySQL\CMySql.cpp">
+      <Filter>mysql</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="net\def.h">
+      <Filter>net</Filter>
+    </ClInclude>
+    <ClInclude Include="net\INet.h">
+      <Filter>net</Filter>
+    </ClInclude>
+    <ClInclude Include="net\TcpClient.h">
+      <Filter>net</Filter>
+    </ClInclude>
+    <ClInclude Include="net\TcpServer.h">
+      <Filter>net</Filter>
+    </ClInclude>
+    <ClInclude Include="net\Udp.h">
+      <Filter>net</Filter>
+    </ClInclude>
+    <ClInclude Include="CKernel.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="mediator\INetMediator.h">
+      <Filter>mediator</Filter>
+    </ClInclude>
+    <ClInclude Include="mediator\TcpClientMediator.h">
+      <Filter>mediator</Filter>
+    </ClInclude>
+    <ClInclude Include="mediator\TcpServerMediator.h">
+      <Filter>mediator</Filter>
+    </ClInclude>
+    <ClInclude Include="mediator\UdpMediator.h">
+      <Filter>mediator</Filter>
+    </ClInclude>
+    <ClInclude Include="MySQL\CMySql.h">
+      <Filter>mysql</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
